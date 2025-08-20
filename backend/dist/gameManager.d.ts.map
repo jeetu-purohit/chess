@@ -1,0 +1,1 @@
+{"version":3,"file":"gameManager.d.ts","sourceRoot":"","sources":["../src/gameManager.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,SAAS,MAAM,IAAI,CAAC;AAIhC,qBAAa,WAAW;IACtB,OAAO,CAAC,KAAK,CAAS;IACtB,OAAO,CAAC,WAAW,CAAmB;IACtC,OAAO,CAAC,KAAK,CAAc;;IAQ3B,OAAO,CAAC,MAAM,EAAE,SAAS;IAKzB,UAAU,CAAC,MAAM,EAAE,SAAS;IAK5B,OAAO,CAAC,UAAU;CAyBnB"}
