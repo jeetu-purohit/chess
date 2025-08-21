@@ -31,6 +31,7 @@ export class Game {
         }
         try {
             this.board.move(move);
+            console.log("valid move");
         }
         catch (e) {
             console.log(e);
